@@ -73,7 +73,7 @@ target_link_libraries(run_kiss_matcher
 )
 
 add_executable(downsampling_speed_comparison src/downsampling_speed_comparison.cc)
-target_link_libraries(downsampling_speed_comparison PRIVATE ${PCL_LIBRARIES} TBB::tbb)
+target_link_libraries(downsampling_speed_comparison PRIVATE ${PCL_LIBRARIES} TBB::tbb kiss_matcher::kiss_matcher_core)
 
 add_executable(conversion_speed_comparison src/conversion_speed_comparison.cc)
-target_link_libraries(conversion_speed_comparison PRIVATE ${PCL_LIBRARIES} TBB::tbb)
+target_link_libraries(conversion_speed_comparison PRIVATE ${PCL_LIBRARIES} TBB::tbb kiss_matcher::kiss_matcher_core)
